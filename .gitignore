@@ -1,0 +1,25 @@
+# Python / Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+*.local
+
+# User Voice Data & Generated Audio
+backend/data/
+
+# Secrets & Environment Files
+.env
+.env.*
+
+# OS / IDE Artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
