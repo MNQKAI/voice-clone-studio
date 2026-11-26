@@ -19,6 +19,13 @@ A local-first zero-shot voice cloning and text-to-speech (TTS) studio powered by
 
 > **Note:** F5-TTS and Whisper model weights are downloaded automatically from Hugging Face on first run.
 
+## Quick Start (Windows)
+
+1. Download `VoiceCloneStudio-v1.0.0-Windows.zip` from [Releases](https://github.com/MNQKAI/voice-clone-studio/releases).
+2. Unzip it and double-click `setup_and_run.bat`.
+   - The first run installs Python/Node dependencies and builds the UI.
+   - Subsequent runs launch the desktop app immediately.
+
 ## Setup
 
 1. **Create and activate a Python virtual environment:**
